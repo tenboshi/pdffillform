@@ -1,0 +1,25 @@
+[
+  {
+    "template": "test_template.pdf",
+    "params": [
+      {
+        "name": "Taro Yamada / Yamada Taro",
+        "department": "IT Systems Dept.",
+        "course": "PDF Form Processing - Basic Course",
+        "date": "2026-04-24",
+        "grade": "A",
+        "note": "Completed all curriculum with excellent results.\nCongratulations on your achievement.",
+        "photo": "image:test_photo.png"
+      },
+      {
+        "name": "Hanako Suzuki / Suzuki Hanako",
+        "department": "General Affairs Dept.",
+        "course": "PDF Form Processing - Basic Course",
+        "date": "2026-04-24",
+        "grade": "B+",
+        "note": "Successfully completed the course.",
+        "photo": "image:test_photo.png"
+      }
+    ]
+  }
+]

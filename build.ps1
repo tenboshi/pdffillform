@@ -1,0 +1,1 @@
+javac.exe -encoding UTF-8  -classpath ".;lib/*" ./FillForm.java

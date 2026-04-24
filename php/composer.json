@@ -1,0 +1,17 @@
+{
+    "name": "local/fillform",
+    "description": "PDFフォーム埋め込みツール (iText7 Java版からの移植)",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "plusforta/pdf-forms": "^1.0",
+        "setasign/fpdi": "^2.5",
+        "tecnickcom/tcpdf": "^6.7",
+        "setasign/fpdi-tcpdf": "^2.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "": "src/"
+        }
+    }
+}
